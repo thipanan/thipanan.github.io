@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สูตรต้มยำทะเลรสเด็ด</title>
+    <style>
+        body { font-family: 'Tahoma', sans-serif; background-color: #f0f8ff; color: #333; margin: 0; padding: 20px; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,255,0.1); }
+        h1 { color: #007bff; text-align: center; }
+        .step { margin-bottom: 15px; padding: 10px; border-left: 5px solid #007bff; background: #e7f3ff; cursor: pointer; transition: 0.3s; }
+        .step:hover { background: #d1e9ff; }
+        .content { display: none; padding: 10px; font-size: 1.1em; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>เมนูต้มยำทะเลน้ำข้น</h1>
+    
+    <div onclick="toggleStep(1)" class="step">ขั้นตอนที่ 1: เตรียมวัตถุดิบ</div>
+    <div id="step1" class="content">เตรียมกุ้ง ปลาหมึก หอย พร้อมเครื่องต้มยำ (ข่า ตะไคร้ ใบมะกรูด พริกขี้หนู)</div>
+
+    <div onclick="toggleStep(2)" class="step">ขั้นตอนที่ 2: ต้มน้ำซุป</div>
+    <div id="step2" class="content">ตั้งหม้อน้ำให้เดือด ใส่เครื่องต้มยำลงไปจนมีกลิ่นหอม</div>
+
+    <div onclick="toggleStep(3)" class="step">ขั้นตอนที่ 3: ปรุงรสและใส่ทะเล</div>
+    <div id="step3" class="content">ปรุงรสด้วยน้ำปลา น้ำมะนาว น้ำพริกเผา จากนั้นใส่ของทะเลลงไป (ห้ามคน) รอจนสุกพร้อมเสิร์ฟ</div>
+</div>
+
+<script>
+    function toggleStep(id) {
+        var x = document.getElementById("step" + id);
+        if (x.style.display === "block") {
+            x.style.display = "none";
+        } else {
+            x.style.display = "block";
+        }
+    }
+</script>
+
+</body>
+</html>
